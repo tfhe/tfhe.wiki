@@ -10,7 +10,9 @@ Feel free to edit !
 
 * Public key support
 * LUT and Automata evaluation
+* multibit mux/demux
 * Windows support
+* multithreading
 
 ## Internal Changes
 
