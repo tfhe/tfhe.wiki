@@ -10,9 +10,18 @@ Feel free to edit !
 
 * Public key support
 * LUT and Automata evaluation
+* Packing/Unpacking in Torus-RingLWE ciphertexts
 * multibit mux/demux
 * Windows support
 * multithreading
+
+## multithreading
+
+From a user's perspective, there are multiple threading models. Which one do we want to support?
+* manual pthread single-use threads?
+* threadpooling (pthread or openmp)?
+* asynchronous with callbacks?
+* dependency graph (makefile like)?
 
 ## Internal Changes
 
