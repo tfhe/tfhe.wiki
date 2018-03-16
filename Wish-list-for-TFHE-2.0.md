@@ -23,6 +23,10 @@ From a user's perspective, there are multiple threading models. Which one do we 
 * asynchronous with callbacks?
 * dependency graph (makefile like)?
 
+## HE Standards
+* review the parameters selection and ensure it conforms to the new standard specification (homomorphicencryption.org)
+* Make sure that TFHE is not left out by the API standard draft (backend API of TFHE)
+
 ## Internal Changes
 
 * move to a C++11 internal API, support C/C++ user-level API
