@@ -26,3 +26,5 @@ From a user's perspective, there are multiple threading models. Which one do we 
 ## Internal Changes
 
 * move to a C++11 internal API, support C/C++ user-level API
+* (parallel) encryption noise generation via cSHAKE standard
+* Gaussian noise -> binomial noise? (as per New Hope?)
