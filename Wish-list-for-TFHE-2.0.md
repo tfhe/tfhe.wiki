@@ -23,6 +23,10 @@ From a user's perspective, there are multiple threading models. Which one do we 
 * threadpooling (pthread or openmp)?
 * asynchronous with callbacks?
 * dependency graph (makefile like)?
+Idea:
+initialization -> thread context
+all subsequent calls pass the thread context in argument
+different thread context => can run in parallel, but the thread itself is not managed by TFHE.
 
 ## HE Standards homomorphicencryption.org
 * review the parameters selection and ensure it conforms to the new standard specification (homomorphicencryption.org)
@@ -31,5 +35,5 @@ From a user's perspective, there are multiple threading models. Which one do we 
 ## Internal Changes
 
 * move to a C++11 internal API, support C/C++ user-level API
-* (parallel) encryption noise generation via cSHAKE standard
-* Gaussian noise -> binomial noise? (as per New Hope?)
+* (parallel) encryption noise generation via cSHAKE standard (parallel version)
+* Gaussian noise -> binomial noise? (like in New Hope?)
