@@ -38,5 +38,6 @@ Idea:
 ## Internal Changes
 
 * move to a C++11 internal API, support C/C++ user-level API
+* pass allocator in argument.
 * (parallel) encryption noise generation via cSHAKE standard (parallel version)
 * Gaussian noise -> binomial noise? (like in New Hope?)
