@@ -14,6 +14,7 @@ Feel free to edit !
 * multibit mux/demux
 * Windows support
 * multithreading
+* simulated mode to estimate the noise propagation, and validate the parameters wrt. security.
 
 ## multithreading
 
@@ -23,7 +24,7 @@ From a user's perspective, there are multiple threading models. Which one do we 
 * asynchronous with callbacks?
 * dependency graph (makefile like)?
 
-## HE Standards
+## HE Standards homomorphicencryption.org
 * review the parameters selection and ensure it conforms to the new standard specification (homomorphicencryption.org)
 * Make sure that TFHE is not left out by the API standard draft (backend API of TFHE)
 
