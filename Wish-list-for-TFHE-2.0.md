@@ -16,6 +16,8 @@ Feel free to edit !
 * multithreading
 * simulated mode to estimate the noise propagation, and validate the parameters wrt. security.
 
+* circuit bootstrapping? (how the user can use it?)
+
 ## multithreading
 
 From a user's perspective, there are multiple threading models. Which one do we want to support?
